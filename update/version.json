@@ -1,0 +1,14 @@
+{
+  "appName": "Hoà Nhị Gia Truyện",
+  "designer": "Design by Hoà Nhị Gia",
+  "hotline": "092.9229.456",
+  "versionCode": 16,
+  "versionName": "2.1.3",
+  "releaseDate": "29/12/2026",
+  "apkUrl": "https://raw.githubusercontent.com/MunRemix22/hoanhigia-truyen-ota/main/update/app-debug.apk",
+  "catalogUrl": "https://raw.githubusercontent.com/MunRemix22/hoanhigia-truyen-ota/main/update/catalog.json",
+  "catalogVersion": 2026122907,
+  "announcement": "v2.1.3: Fix triệt để sstruyen.top từ Ch.152+ & hỗ trợ leech full bộ mọi truyện sstruyen.top qua API phân trang 50 ch/trang!",
+  "changelog": "• Fix triệt để lỗi sstruyen.top không tải được từ chương 152 trở đi: tích hợp trực tiếp API phân trang mục lục api.sstruyen.top (50 ch/trang), nhảy và tiếp tục thẳng tới mọi chương Ch.152–Ch.925+ không bao giờ đứt mạch\n• Trích xuất đầy đủ tóm tắt truyện gốc từ Next.js RSC payload & thêm sẵn nguồn SSTruyen.top vào Bộ Lọc Đa Web",
+  "forceUpdate": false
+}
