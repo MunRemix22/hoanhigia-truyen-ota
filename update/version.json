@@ -1,0 +1,14 @@
+{
+  "appName": "Hoà Nhị Gia Truyện",
+  "designer": "Design by Hoà Nhị Gia",
+  "hotline": "092.9229.456",
+  "versionCode": 13,
+  "versionName": "2.1.0",
+  "releaseDate": "29/12/2026",
+  "apkUrl": "https://raw.githubusercontent.com/MunRemix22/hoanhigia-truyen-ota/main/update/app-debug.apk",
+  "catalogUrl": "https://raw.githubusercontent.com/MunRemix22/hoanhigia-truyen-ota/main/update/catalog.json",
+  "catalogVersion": 2026122904,
+  "announcement": "Đã thêm chạy ngầm leech & đăng truyện tự động + thông báo chuông/rung khi hoàn tất!",
+  "changelog": "• Chạy ngầm tải & đăng truyện tự động bằng Android Foreground Service (dataSync + WakeLock): thoát ra màn hình chính hoặc tắt màn hình máy vẫn leech & đăng không gián đoạn\n• Thanh thông báo tiến độ % trực tiếp kèm nút Dừng tải ngay trên khay thông báo Android\n• Thông báo chuông/rung tự động ngay khi tải & đăng truyện xong\n• Tuỳ chọn tự động đẩy lên GitHub OTA sau khi tải xong để máy user nhận truyện hoàn toàn tự động",
+  "forceUpdate": false
+}
