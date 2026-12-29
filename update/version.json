@@ -2,13 +2,13 @@
   "appName": "Hoà Nhị Gia Truyện",
   "designer": "Design by Hoà Nhị Gia",
   "hotline": "092.9229.456",
-  "versionCode": 14,
-  "versionName": "2.1.1",
+  "versionCode": 15,
+  "versionName": "2.1.2",
   "releaseDate": "29/12/2026",
   "apkUrl": "https://raw.githubusercontent.com/MunRemix22/hoanhigia-truyen-ota/main/update/app-debug.apk",
   "catalogUrl": "https://raw.githubusercontent.com/MunRemix22/hoanhigia-truyen-ota/main/update/catalog.json",
-  "catalogVersion": 2026122905,
-  "announcement": "v2.1.1: Fix leech truyện từ sstruyen.top & các web Next.js/Tailwind (#list-chapter, /doc-truyen/<slug>-chuong-N, div.wrapper.prose)!",
-  "changelog": "• Fix triệt để lỗi leech truyện từ sstruyen.top và các web Next.js/Tailwind có link dạng /truyen/<slug>#list-chapter → /doc-truyen/<slug>-chuong-N-<id>\n• Tự động bỏ neo #list-chapter, tách nội dung chuẩn từ khung div.wrapper.prose (bỏ qua khung ẩn opacity-0), lấy đúng tác giả (book:author), ảnh bìa, tổng số chương & nối tiếp Chương sau liên tục",
+  "catalogVersion": 2026122906,
+  "announcement": "v2.1.2: Tinh gọn giao diện độc giả — ẩn mục cấu hình AI, đồng bộ & chi tiết phiên bản (chỉ hiện với Admin), tự động báo khi có bản cập nhật!",
+  "changelog": "• Ẩn hoàn toàn mục Kết nối AI Gemini, Đồng bộ Kho Truyện Đa Máy (OTA) và Chi tiết phiên bản đối với tài khoản độc giả (chỉ hiển thị với tài khoản Admin)\n• Tài khoản độc giả chỉ cần bấm Kiểm tra Online hoặc nhận thông báo tự động mỗi khi có truyện/bản cập nhật mới",
   "forceUpdate": false
 }
