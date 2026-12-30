@@ -3,13 +3,25 @@
   "designer": "Design by Hoà Nhị Gia",
   "hotline": "092.9229.456",
   "schemaVersion": 2,
-  "catalogVersion": 1798638975885,
-  "updatedAt": 1798639326686,
-  "announcement": "Tự động cập nhật truyện mới: Cao Thủ Tu Chân",
+  "catalogVersion": 1798639621654,
+  "updatedAt": 1798639644003,
+  "announcement": "Tự động cập nhật truyện mới: Cao thủ tu chân - Diệp Thiên (Truyện full) - Tác giả: Phong Hòa",
   "purgeDemoStories": true,
-  "totalStories": 9,
-  "totalChapters": 13777,
+  "totalStories": 11,
+  "totalChapters": 15967,
   "storyFiles": [
+    {
+      "slug": "cao-thu-tu-chan-diep-thien-truyen-full-tac-gia-phong-hoa",
+      "filePath": "update\/stories\/cao-thu-tu-chan-diep-thien-truyen-full-tac-gia-phong-hoa.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/cao-thu-tu-chan-diep-thien-truyen-full-tac-gia-phong-hoa.json",
+      "title": "Cao thủ tu chân - Diệp Thiên (Truyện full) - Tác giả: Phong Hòa",
+      "author": "Phong H\\u00f2a",
+      "genre": "Huyền Huyễn",
+      "status": "Hoàn thành",
+      "coverImageUrl": "https:\/\/img.metruyenhot.fit\/images\/assets\/img\/story\/QyguL8k4D6TsPKybSVNki6E9BAdCfar8DbVvUVc3.jpg",
+      "chapterCount": 50,
+      "updatedAt": 1798639621400
+    },
     {
       "slug": "cao-thu-tu-chan",
       "filePath": "update\/stories\/cao-thu-tu-chan.json",
@@ -21,6 +33,18 @@
       "coverImageUrl": "https:\/\/img.xtruyen.vn\/cao-thu-tu-chan.webp",
       "chapterCount": 98,
       "updatedAt": 1798638947538
+    },
+    {
+      "slug": "hong-mong-thien-de",
+      "filePath": "update\/stories\/hong-mong-thien-de.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/hong-mong-thien-de.json",
+      "title": "Hồng Mông Thiên Đế",
+      "author": "Vi Vi Hồng Khí",
+      "genre": "Huyền Huyễn",
+      "status": "Hoàn thành",
+      "coverImageUrl": "https:\/\/file.sstruyen.top\/files\/covers\/hong-mong-thien-de.webp?v=1769178383963",
+      "chapterCount": 2140,
+      "updatedAt": 1798635360200
     },
     {
       "slug": "quan-than",
