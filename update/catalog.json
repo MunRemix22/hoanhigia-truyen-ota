@@ -1,0 +1,102 @@
+{
+  "appName": "Hoà Nhị Gia Truyện",
+  "designer": "Design by Hoà Nhị Gia",
+  "hotline": "092.9229.456",
+  "schemaVersion": 2,
+  "catalogVersion": 1798613082536,
+  "updatedAt": 1798613129816,
+  "announcement": "Cập nhật kho truyện mới nhất từ Hoà Nhị Gia!",
+  "purgeDemoStories": true,
+  "totalStories": 6,
+  "totalChapters": 8316,
+  "storyFiles": [
+    {
+      "slug": "dich-he-thong-cua-hang-o-di-gioi-full",
+      "filePath": "update\/stories\/dich-he-thong-cua-hang-o-di-gioi-full.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/dich-he-thong-cua-hang-o-di-gioi-full.json",
+      "title": "[Dịch] Hệ Thống Cửa Hàng Ở Dị Giới - Full",
+      "author": "341 Nhân",
+      "genre": "Huyền Huyễn",
+      "status": "Hoàn thành",
+      "coverImageUrl": "https:\/\/cdn.truyenonl.net\/images\/public\/i-220f6f5c100a5382f5867f6c229db4a6.jpg",
+      "chapterCount": 219,
+      "updatedAt": 1798613082409
+    },
+    {
+      "slug": "van-co-than-de",
+      "filePath": "update\/stories\/van-co-than-de.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/van-co-than-de.json",
+      "title": "Vạn Cổ Thần Đế",
+      "author": "Sưu tầm",
+      "genre": "Huyền Huyễn",
+      "status": "Hoàn thành",
+      "coverImageUrl": "https:\/\/img.xtruyen.vn\/van-co-than-de.webp",
+      "chapterCount": 200,
+      "updatedAt": 1798612188323
+    },
+    {
+      "slug": "dich-sat-luc-he-thong-tuyet-the-sat-than",
+      "filePath": "update\/stories\/dich-sat-luc-he-thong-tuyet-the-sat-than.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/dich-sat-luc-he-thong-tuyet-the-sat-than.json",
+      "title": "[Dịch] Sát Lục Hệ Thống, Tuyệt Thế Sát Thần",
+      "author": "Mộng Duy Ngư",
+      "genre": "Huyền Huyễn",
+      "status": "Hoàn thành",
+      "coverImageUrl": "https:\/\/s2.ttyapi.site\/sing\/cover\/6771685745036ef83e6a89ac.jpg?time=1739808856846",
+      "chapterCount": 668,
+      "updatedAt": 1798609730834
+    },
+    {
+      "slug": "dich-co-chan-nhan",
+      "filePath": "update\/stories\/dich-co-chan-nhan.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/dich-co-chan-nhan.json",
+      "title": "[Dịch] Cổ Chân Nhân",
+      "author": "Cổ Chân Nhân",
+      "genre": "Huyền Huyễn",
+      "status": "Đang ra",
+      "coverImageUrl": "https:\/\/cdn.truyenonl.net\/images\/public\/i-84d887d57ab0e581169c636f18b23e19.jpg",
+      "chapterCount": 3804,
+      "updatedAt": 1798584966457
+    },
+    {
+      "slug": "trieu-hoan-chi-vo-hiep-vo-song",
+      "filePath": "update\/stories\/trieu-hoan-chi-vo-hiep-vo-song.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/trieu-hoan-chi-vo-hiep-vo-song.json",
+      "title": "Triệu Hoán Chi Võ Hiệp Vô Song",
+      "author": "Phong Lạc Giang Nam",
+      "genre": "Huyền Huyễn",
+      "status": "Hoàn thành",
+      "coverImageUrl": "https:\/\/file.sstruyen.top\/files\/covers\/trieu-hoan-chi-vo-hiep-vo-song.webp",
+      "chapterCount": 916,
+      "updatedAt": 1798562284610
+    },
+    {
+      "slug": "bat-dau-muoi-lien",
+      "filePath": "update\/stories\/bat-dau-muoi-lien.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/bat-dau-muoi-lien.json",
+      "title": "Bắt Đầu Mười Liên",
+      "author": "Hoà Nhị Gia",
+      "genre": "Tiên Hiệp",
+      "status": "Đang ra",
+      "coverImageUrl": "https:\/\/cdn.truyenonl.net\/images\/public\/i-3c1d6e0e705d58a0272b86700509bb86.jpg",
+      "chapterCount": 2509,
+      "updatedAt": 1798542036431
+    }
+  ],
+  "customMissions": [
+    {
+      "title": "Sự kiện Độc giả Hoà Nhị Gia",
+      "description": "Bấm hoàn thành sự kiện tri ân độc giả tuần này để nhận quà Đậu từ Admin",
+      "rewardBeans": 30,
+      "iconEmoji": "📅",
+      "isActive": true
+    },
+    {
+      "title": "Khám phá bộ truyện mới đăng",
+      "description": "Ủng hộ tủ truyện mới cập nhật của Hoà Nhị Gia Truyện — nhận thưởng 1 lần",
+      "rewardBeans": 50,
+      "iconEmoji": "🎯",
+      "isActive": true
+    }
+  ]
+}
