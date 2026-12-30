@@ -3,24 +3,24 @@
   "designer": "Design by Hoà Nhị Gia",
   "hotline": "092.9229.456",
   "schemaVersion": 2,
-  "catalogVersion": 1798625818722,
-  "updatedAt": 1798625904899,
-  "announcement": "Tự động cập nhật truyện mới: [Dịch] Kiếm Lai",
+  "catalogVersion": 1798638975885,
+  "updatedAt": 1798639326686,
+  "announcement": "Tự động cập nhật truyện mới: Cao Thủ Tu Chân",
   "purgeDemoStories": true,
   "totalStories": 9,
-  "totalChapters": 12062,
+  "totalChapters": 13777,
   "storyFiles": [
     {
-      "slug": "dich-trong-sinh-tro-thanh-manh-nhat-vu-tru",
-      "filePath": "update\/stories\/dich-trong-sinh-tro-thanh-manh-nhat-vu-tru.json",
-      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/dich-trong-sinh-tro-thanh-manh-nhat-vu-tru.json",
-      "title": "[Dịch] Trọng Sinh Trở Thành Mạnh Nhất Vũ Trụ",
-      "author": "Cực Địa Phong Nhận",
+      "slug": "cao-thu-tu-chan",
+      "filePath": "update\/stories\/cao-thu-tu-chan.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/cao-thu-tu-chan.json",
+      "title": "Cao Thủ Tu Chân",
+      "author": "Sưu tầm",
       "genre": "Huyền Huyễn",
       "status": "Hoàn thành",
-      "coverImageUrl": "https:\/\/cdn.truyenonl.net\/images\/public\/trong-sinh-tro-thanh-manh-nhat-vu-tru.jpg",
-      "chapterCount": 1021,
-      "updatedAt": 1798625818608
+      "coverImageUrl": "https:\/\/img.xtruyen.vn\/cao-thu-tu-chan.webp",
+      "chapterCount": 98,
+      "updatedAt": 1798638947538
     },
     {
       "slug": "quan-than",
@@ -31,20 +31,20 @@
       "genre": "Đô Thị",
       "status": "Hoàn thành",
       "coverImageUrl": "https:\/\/file.sstruyen.top\/files\/covers\/quan-than.webp",
-      "chapterCount": 385,
-      "updatedAt": 1798625817748
+      "chapterCount": 943,
+      "updatedAt": 1798627068229
     },
     {
-      "slug": "dich-kiem-lai",
-      "filePath": "update\/stories\/dich-kiem-lai.json",
-      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/dich-kiem-lai.json",
-      "title": "[Dịch] Kiếm Lai",
-      "author": "Sưu tầm",
+      "slug": "dich-trong-sinh-tro-thanh-manh-nhat-vu-tru",
+      "filePath": "update\/stories\/dich-trong-sinh-tro-thanh-manh-nhat-vu-tru.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/dich-trong-sinh-tro-thanh-manh-nhat-vu-tru.json",
+      "title": "[Dịch] Trọng Sinh Trở Thành Mạnh Nhất Vũ Trụ",
+      "author": "Cực Địa Phong Nhận",
       "genre": "Huyền Huyễn",
       "status": "Hoàn thành",
-      "coverImageUrl": "https:\/\/img.xtruyen.vn\/kiem-lai-tang-thu-vien.webp",
-      "chapterCount": 80,
-      "updatedAt": 1798625763693
+      "coverImageUrl": "https:\/\/cdn.truyenonl.net\/images\/public\/trong-sinh-tro-thanh-manh-nhat-vu-tru.jpg",
+      "chapterCount": 2160,
+      "updatedAt": 1798626608363
     },
     {
       "slug": "dich-he-thong-cua-hang-o-di-gioi-full",
