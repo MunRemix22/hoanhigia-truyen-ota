@@ -3,13 +3,37 @@
   "designer": "Design by Hoà Nhị Gia",
   "hotline": "092.9229.456",
   "schemaVersion": 2,
-  "catalogVersion": 1798620578837,
-  "updatedAt": 1798621163208,
+  "catalogVersion": 1798625818722,
+  "updatedAt": 1798625904899,
   "announcement": "Tự động cập nhật truyện mới: [Dịch] Kiếm Lai",
   "purgeDemoStories": true,
-  "totalStories": 7,
-  "totalChapters": 8356,
+  "totalStories": 9,
+  "totalChapters": 12062,
   "storyFiles": [
+    {
+      "slug": "dich-trong-sinh-tro-thanh-manh-nhat-vu-tru",
+      "filePath": "update\/stories\/dich-trong-sinh-tro-thanh-manh-nhat-vu-tru.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/dich-trong-sinh-tro-thanh-manh-nhat-vu-tru.json",
+      "title": "[Dịch] Trọng Sinh Trở Thành Mạnh Nhất Vũ Trụ",
+      "author": "Cực Địa Phong Nhận",
+      "genre": "Huyền Huyễn",
+      "status": "Hoàn thành",
+      "coverImageUrl": "https:\/\/cdn.truyenonl.net\/images\/public\/trong-sinh-tro-thanh-manh-nhat-vu-tru.jpg",
+      "chapterCount": 1021,
+      "updatedAt": 1798625818608
+    },
+    {
+      "slug": "quan-than",
+      "filePath": "update\/stories\/quan-than.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/quan-than.json",
+      "title": "Quan Thần",
+      "author": "Hà Thường Tại",
+      "genre": "Đô Thị",
+      "status": "Hoàn thành",
+      "coverImageUrl": "https:\/\/file.sstruyen.top\/files\/covers\/quan-than.webp",
+      "chapterCount": 385,
+      "updatedAt": 1798625817748
+    },
     {
       "slug": "dich-kiem-lai",
       "filePath": "update\/stories\/dich-kiem-lai.json",
@@ -19,8 +43,8 @@
       "genre": "Huyền Huyễn",
       "status": "Hoàn thành",
       "coverImageUrl": "https:\/\/img.xtruyen.vn\/kiem-lai-tang-thu-vien.webp",
-      "chapterCount": 40,
-      "updatedAt": 1798620265567
+      "chapterCount": 80,
+      "updatedAt": 1798625763693
     },
     {
       "slug": "dich-he-thong-cua-hang-o-di-gioi-full",
@@ -31,8 +55,8 @@
       "genre": "Huyền Huyễn",
       "status": "Hoàn thành",
       "coverImageUrl": "https:\/\/cdn.truyenonl.net\/images\/public\/i-220f6f5c100a5382f5867f6c229db4a6.jpg",
-      "chapterCount": 219,
-      "updatedAt": 1798613082409
+      "chapterCount": 2479,
+      "updatedAt": 1798618271594
     },
     {
       "slug": "van-co-than-de",
