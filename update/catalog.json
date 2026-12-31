@@ -3,12 +3,12 @@
   "designer": "Design by Hoà Nhị Gia",
   "hotline": "092.9229.456",
   "schemaVersion": 2,
-  "catalogVersion": 1798640065189,
-  "updatedAt": 1798640080970,
+  "catalogVersion": 1798697866526,
+  "updatedAt": 1798697881502,
   "announcement": "Tự động cập nhật truyện mới: Cao thủ tu chân - Diệp Thiên (Truyện full) - Tác giả: Phong Hòa",
   "purgeDemoStories": true,
   "totalStories": 11,
-  "totalChapters": 16217,
+  "totalChapters": 16267,
   "storyFiles": [
     {
       "slug": "cao-thu-tu-chan-diep-thien-truyen-full-tac-gia-phong-hoa",
@@ -19,8 +19,8 @@
       "genre": "Huyền Huyễn",
       "status": "Hoàn thành",
       "coverImageUrl": "https:\/\/img.metruyenhot.fit\/images\/assets\/img\/story\/QyguL8k4D6TsPKybSVNki6E9BAdCfar8DbVvUVc3.jpg",
-      "chapterCount": 300,
-      "updatedAt": 1798640064904
+      "chapterCount": 350,
+      "updatedAt": 1798697866251
     },
     {
       "slug": "cao-thu-tu-chan",
