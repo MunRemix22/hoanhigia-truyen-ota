@@ -3,13 +3,25 @@
   "designer": "Design by Hoà Nhị Gia",
   "hotline": "092.9229.456",
   "schemaVersion": 2,
-  "catalogVersion": 1798739624183,
-  "updatedAt": 1798739636827,
-  "announcement": "Tự động cập nhật truyện mới: Cao thủ tu chân - Diệp Thiên (Truyện full) - Tác giả: Phong Hòa",
+  "catalogVersion": 1798869457704,
+  "updatedAt": 1798869472111,
+  "announcement": "Tự động cập nhật truyện mới: Cao Thủ Tu Chân",
   "purgeDemoStories": true,
-  "totalStories": 11,
-  "totalChapters": 16567,
+  "totalStories": 12,
+  "totalChapters": 16577,
   "storyFiles": [
+    {
+      "slug": "cao-thu-tu-chan",
+      "filePath": "update\/stories\/cao-thu-tu-chan.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/cao-thu-tu-chan.json",
+      "title": "Cao Thủ Tu Chân",
+      "author": "Phong Hòa",
+      "genre": "Tiên Hiệp",
+      "status": "Đang ra",
+      "coverImageUrl": "https:\/\/cdn.apptruyen.net\/images\/public\/cao-thu-tu-chan.jpg",
+      "chapterCount": 10,
+      "updatedAt": 1798869457415
+    },
     {
       "slug": "cao-thu-tu-chan-diep-thien-truyen-full-tac-gia-phong-hoa",
       "filePath": "update\/stories\/cao-thu-tu-chan-diep-thien-truyen-full-tac-gia-phong-hoa.json",
@@ -23,9 +35,9 @@
       "updatedAt": 1798739624001
     },
     {
-      "slug": "cao-thu-tu-chan",
-      "filePath": "update\/stories\/cao-thu-tu-chan.json",
-      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/cao-thu-tu-chan.json",
+      "slug": "cao-thu-tu-chan-2",
+      "filePath": "update\/stories\/cao-thu-tu-chan-2.json",
+      "rawUrl": "https:\/\/raw.githubusercontent.com\/MunRemix22\/hoanhigia-truyen-ota\/main\/update\/stories\/cao-thu-tu-chan-2.json",
       "title": "Cao Thủ Tu Chân",
       "author": "Sưu tầm",
       "genre": "Huyền Huyễn",
