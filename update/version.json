@@ -1,0 +1,14 @@
+{
+  "appName": "Hoà Nhị Gia Truyện",
+  "designer": "Design by Hoà Nhị Gia",
+  "hotline": "092.9229.456",
+  "versionCode": 19,
+  "versionName": "2.4.0",
+  "releaseDate": "31/12/2026",
+  "apkUrl": "https://raw.githubusercontent.com/MunRemix22/hoanhigia-truyen-ota/main/update/app-debug.apk",
+  "catalogUrl": "https://raw.githubusercontent.com/MunRemix22/hoanhigia-truyen-ota/main/update/catalog.json",
+  "catalogVersion": 2026123101,
+  "announcement": "v2.4.0: Fix full chương metruyenhot.fit (vượt mốc 50 chương tới 3.396+ chương), ghim sẵn MeTruyenHot.fit ở tab Lọc Truyện & thêm Giọng đọc AI (mở khoá bằng Đậu)!",
+  "changelog": "• Fix triệt để lỗi metruyenhot.fit chỉ leech được chương 1–50: đọc chuẩn mục lục chapter-ranges & phân trang ?page=2..N (leech full 3.396+ chương mượt mà), đồng thời ghim cứng MeTruyenHot.fit làm nguồn mặc định ở tab Lọc Truyện\n• Thêm trình đọc Giọng đọc AI (4 giọng: Nữ Chuẩn AI, Nữ Dịu Dàng, Nam Trầm Ấm, Kể Chuyện Nhanh) ngay trong trình đọc truyện, tự bôi sáng đoạn đang đọc & tự chuyển chương kế\n• Thêm tuỳ chỉnh mở khoá Giọng đọc AI bằng Đậu (audioBeanCost) và chương Premium đọc chữ ngay trong cả mục AI Leech (1 chương / Full bộ / Nhiều bộ) và mục Đăng / Sửa chương của Admin",
+  "forceUpdate": false
+}
