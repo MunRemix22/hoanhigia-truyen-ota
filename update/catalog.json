@@ -3,12 +3,12 @@
   "designer": "Design by Hoà Nhị Gia",
   "hotline": "092.9229.456",
   "schemaVersion": 2,
-  "catalogVersion": 1798869457704,
-  "updatedAt": 1798869472111,
+  "catalogVersion": 1798869534523,
+  "updatedAt": 1798869547076,
   "announcement": "Tự động cập nhật truyện mới: Cao Thủ Tu Chân",
   "purgeDemoStories": true,
   "totalStories": 12,
-  "totalChapters": 16577,
+  "totalChapters": 16578,
   "storyFiles": [
     {
       "slug": "cao-thu-tu-chan",
@@ -19,8 +19,8 @@
       "genre": "Tiên Hiệp",
       "status": "Đang ra",
       "coverImageUrl": "https:\/\/cdn.apptruyen.net\/images\/public\/cao-thu-tu-chan.jpg",
-      "chapterCount": 10,
-      "updatedAt": 1798869457415
+      "chapterCount": 11,
+      "updatedAt": 1798869534326
     },
     {
       "slug": "cao-thu-tu-chan-diep-thien-truyen-full-tac-gia-phong-hoa",
